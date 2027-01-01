@@ -7,11 +7,11 @@
 
 <p align="left"> <a href="https://twitter.com/atreyakamat" target="blank"><img src="https://img.shields.io/twitter/follow/atreyakamat?logo=twitter&style=for-the-badge" alt="atreyakamat" /></a> </p>
 
-- 👨‍💻 all of my projects are available at [atreyakamat.dev](atreyakamat.dev)
+- 👨‍💻 all of my projects are available at [atreyakamat.dev](https://atreyakamat.dev)
 
-- 📝 I regularly write articles on [blog.atreyakamat.dev](blog.atreyakamat.dev)
+- 📝 I regularly write articles on [blog.atreyakamat.dev](https://atreyakamat.dev/blog)
 
-- 💬 ssk me about **ideas, tools, problems**
+- 💬 ask me about **ideas, tools, problems**
 
 - 📫 How to reach me **atreyakamat@gmail.com**
 
